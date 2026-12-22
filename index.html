@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>С Новым 2027 годом</title>
 <meta name="description" content="Новогодняя ёлка, которую можно обойти кругом: семь игрушек, семь историй и отсчёт до полуночи по вашим часам.">
-<meta property="og:type" content="website"><meta property="og:title" content="С Новым 2027 годом"><meta property="og:description" content="Ёлка, которую можно обойти кругом: семь игрушек, семь историй и отсчёт до полуночи."><meta property="og:url" content="https://vladislavzadorozhnyy.github.io/new-year-2027/"><meta property="og:image" content="https://vladislavzadorozhnyy.github.io/new-year-2027/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ru_RU"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="С Новым 2027 годом"><meta property="og:description" content="Ёлка, которую можно обойти кругом: семь игрушек, семь историй и отсчёт до полуночи."><meta property="og:url" content="https://vladislavzadorozhnyy.github.io/new-year-2027/"><meta property="og:image" content="https://vladislavzadorozhnyy.github.io/new-year-2027/preview.jpg?v=4"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ru_RU"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='12.5' y='1' width='7' height='6' rx='1.5' fill='%23e0a63a'/%3E%3Ccircle cx='16' cy='19' r='12' fill='%23c4101f'/%3E%3Cpath d='M8 17a8.5 8.5 0 0 1 5-6' stroke='%23fff' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 @font-face{font-family:Rubik;src:url(fonts/Rubik.woff2) format("woff2");font-weight:700 900;font-display:block}
@@ -53,24 +53,37 @@ i{font-style:normal;display:inline-block;width:.70em;text-align:center}u{text-de
 #nav button::before{content:"";position:absolute;left:50%;top:50%;width:var(--d);height:calc(var(--d)*1.27);margin:calc(var(--d)*-.64) 0 0 calc(var(--d)*-.5);border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:#c9b79a;box-shadow:0 0 0 1px rgba(80,60,30,.25);transition:background .3s,box-shadow .3s,transform .3s}
 #nav .lit::before{background:#ffb347;box-shadow:0 0 0 1px rgba(170,90,10,.4),0 0 10px 1px rgba(255,160,50,.55)}#nav .on::before{transform:scale(1.5);background:#ffc766;box-shadow:0 0 0 1px rgba(170,90,10,.5),0 0 20px 5px rgba(255,150,40,.7)}
 #nav span{position:absolute;right:calc(var(--d)*3.4);top:50%;transform:translate(6px,-50%);font:600 calc(var(--d)*1.45)/1 Golos,sans-serif;white-space:nowrap;padding:.5em .75em;border-radius:99px;background:rgba(var(--veil),.94);opacity:0;pointer-events:none;transition:.2s}#nav button:hover span,#nav button:focus-visible span{opacity:1;transform:translate(0,-50%)}
-button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}#nav button:focus-visible{outline-offset:-4px;border-radius:50%}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}#nav button:focus-visible{outline-offset:-4px;border-radius:50%}
 #mode{position:fixed;z-index:6;right:clamp(10px,1.3vw,28px);bottom:clamp(8px,1.6vh,22px);display:flex;align-items:center;gap:.6em;border:0;background:none;color:var(--ink);font:600 max(13px,calc(var(--u)*.98))/1 Golos,sans-serif;padding:.5em;cursor:pointer;opacity:.78;transition:opacity .2s,color .5s}#mode:hover{opacity:1}#mode{opacity:.92;text-shadow:0 0 .3em rgba(255,255,255,.95),0 0 .8em rgba(255,255,255,.9),0 0 1.4em rgba(255,255,255,.7)}.dark #mode{text-shadow:0 0 .4em rgba(10,18,48,.9),0 0 1.2em rgba(10,18,48,.8)}
-#mode::before{content:"";width:2.3em;height:1.25em;border-radius:1em;background:radial-gradient(circle at .64em 50%,#fff .43em,transparent .47em),#8d99ad;transition:background .2s}#mode[aria-pressed=true]::before{background:radial-gradient(circle at 1.66em 50%,#fff .43em,transparent .47em),#1d8a4e}
+#mode::before{content:"";width:2.3em;height:1.25em;border-radius:1em;background:radial-gradient(circle at .64em 50%,#fff .43em,transparent .47em),#8d99ad;transition:background .2s}#mode[aria-pressed=true]::before{background:radial-gradient(circle at 1.66em 50%,#1a1206 .43em,transparent .47em),#ffc04f}
 #note{position:fixed;z-index:7;right:calc(clamp(10px,1.3vw,28px) + max(13px,var(--u)*.98)*11.6);bottom:clamp(6px,1.2vh,18px);transform:translateY(180%);background:#14213d;color:#fff;font-size:max(14px,calc(var(--u)*1.1));line-height:1.2;padding:.6em 1.1em;border-radius:12px;max-width:86vw;opacity:0;transition:transform .4s,opacity .3s;pointer-events:none}#note.on{transform:none;opacity:1}
 .end{top:auto;bottom:clamp(44px,6.4vh,76px);left:var(--pad);right:calc(var(--pad) + 2vw);width:auto;transform:none;display:flex;align-items:end;justify-content:space-between;gap:2em;font-size:max(16px,calc(var(--u)*1.2))}
 .end h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.end p{margin:0;max-width:18em;font-size:max(17px,calc(var(--u)*2));line-height:1.3}
-.end button,.end summary{pointer-events:auto;font:600 1em/1 Golos,sans-serif;color:#1a1206;background:#ffc04f;border:0;border-radius:99px;padding:.95em 1.5em;cursor:pointer;white-space:nowrap}.end button:hover{background:#ffd481}
-.end details{pointer-events:auto;position:relative}.end summary{list-style:none;background:rgba(255,255,255,.14);color:inherit}.end summary::-webkit-details-marker{display:none}.end summary:hover{background:rgba(255,255,255,.24)}
-.end details div{position:absolute;right:0;bottom:calc(100% + 12px);width:min(620px,86vw);max-height:66vh;overflow:auto;background:rgba(10,16,38,.96);color:#dfe5f3;padding:1.5em 1.7em;border-radius:20px;font-size:16px;line-height:1.5}.end details p{max-width:none;margin:0 0 .8em;color:inherit;text-wrap:pretty}
+.end button{pointer-events:auto;font:600 1em/1 Golos,sans-serif;color:#1a1206;background:#ffc04f;border:0;border-radius:99px;padding:.95em 1.5em;cursor:pointer;white-space:nowrap}.end button:hover{background:#ffd481}
+.end button.alt{background:rgba(255,255,255,.14);color:inherit}.end button.alt:hover{background:rgba(255,255,255,.24)}
+/* окно с источниками: всё позади размыто, текст по центру */
+#facts{position:fixed;inset:0;z-index:20;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;background:none;color:#e6e9f3;overflow:hidden;opacity:0;transition:opacity .35s,overlay .35s allow-discrete,display .35s allow-discrete}
+#facts[open]{opacity:1}@starting-style{#facts[open]{opacity:0}}
+#facts::backdrop{background:none}
+/* размывается сама страница под окном: так одинаково работает во всех браузерах */
+#facts::before{content:"";position:absolute;inset:0;background:rgba(8,14,40,.56)}
+body>:not(dialog){transition:filter .35s}body:has(#facts[open]){background:#141d45}body:has(#facts[open])>:not(dialog){filter:blur(22px) saturate(1.2)}
+#facts .in{position:absolute;inset:0;overflow:auto;overscroll-behavior:contain;display:grid;align-content:safe center;justify-items:center;text-align:center;padding:max(26px,4vh) var(--pad)}
+#facts h2{font-size:max(34px,calc(var(--u)*4.6));color:#fff3de;outline:0}
+#facts dl{margin:max(18px,3.2vh) 0 max(22px,3.6vh);display:grid;grid-template-columns:repeat(2,minmax(0,26em));gap:max(16px,2.8vh) 3.2em;justify-content:center;font-size:max(16px,calc(var(--u)*1.42));line-height:1.45}
+#facts dl div:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;max-width:38em}
+#facts dt{font:800 1.28em/1.15 Rubik,Impact,sans-serif;color:#ffb648;margin-bottom:.3em}#facts dd{margin:0;text-wrap:balance}
+#facts button{font:600 max(17px,calc(var(--u)*1.4))/1 Golos,sans-serif;color:#1a1206;background:#ffc04f;border:0;border-radius:99px;padding:.95em 2.2em;cursor:pointer}#facts button:hover{background:#ffd481}#facts button:focus-visible{outline:3px solid #fff3de;outline-offset:3px}
 .end .acts{display:flex;gap:12px;align-items:center}
 .wait{position:fixed;left:var(--pad);bottom:6vh;color:var(--soft);transition:opacity .5s}.ready .wait{opacity:0}
+.cap[data-s=sputnik] p{max-width:19.5em}
 @media (max-aspect-ratio:9/10){
 :root{--u:1vw;--pad:5.6vw}
 .cap,.cap.r,.cap.hero{top:auto;bottom:max(46px,6vh);left:var(--pad);right:var(--pad);width:auto;transform:translateY(var(--y,0px))}.cap::before{content:"";position:absolute;z-index:-1;inset:-12vh calc(var(--pad)*-1) -12vh;background:linear-gradient(transparent,rgba(var(--veil),.90) 36%)}.cap.watch::before,.meas .cap::before{display:none}
-body{font-size:17px;line-height:1.38}.cap.hero p{font-size:17px;margin-top:.6em;max-width:none}.cap p{margin-top:.55em}
+body{font-size:17px;line-height:1.38}.cap.hero p{font-size:17px;margin-top:.6em;max-width:none}.cap p{margin-top:.55em}.cap[data-s=sputnik] p{max-width:none}
 #nav{display:none}#timer{--d:19vw;gap:3.4vw;left:var(--pad)}#timer.small,#timer.small.rr{--d:16.4vw;left:var(--pad);right:auto}#timer.small small{font-size:10.5px}
 #mode{left:calc(var(--pad) - .5em);right:auto;bottom:max(8px,1vh)}#note{left:var(--pad);right:var(--pad);bottom:6px;font-size:14px;text-align:center}
-.end{left:var(--pad);right:var(--pad);bottom:max(52px,7vh);display:block;transform:none}.end .acts{margin-top:14px;gap:8px}.end button,.end summary{padding:.95em 1.1em;font-size:15px}.end::before{display:none}.end details{position:static}.end details div{left:0;right:0;width:auto}}
+.end{left:var(--pad);right:var(--pad);bottom:max(52px,7vh);display:block;transform:none}.end .acts{margin-top:14px;gap:8px}.end button{padding:.95em 1.1em;font-size:15px}.end::before{display:none}#facts .in{padding-top:18px;padding-bottom:18px}#facts dl{grid-template-columns:minmax(0,30em);font-size:15px;line-height:1.38;gap:13px;margin:14px 0 18px}}
 /* без 3D: обычная страница со снимками */
 .still #gl,.still #grab,.still #nav,.still #mode{display:none}.still .cap{--h:calc(var(--u)*6.3);--t:max(17px,calc(var(--u)*1.9));position:relative;inset:auto;width:auto;max-width:none;min-height:100vh;opacity:1;visibility:visible;transform:none;display:grid;align-content:center;padding:24vh 52vw 8vh var(--pad);background:var(--pic) 50%/cover;pointer-events:auto}.still .cap.r{padding:24vh var(--pad) 8vh 53vw}
 .still .cap[data-s=watch],.still .cap[data-s=sputnik],.still .cap[data-s=record],.still .cap[data-s=fin],.still .cap[data-s=sun][data-a]{--ink:#fff3de;--soft:#e2e6f2;--acc:#ffb648;color:var(--ink)}.still .steps{gap:1.2em}.still .step{grid-area:auto;opacity:1;transform:none}.still #timer{position:absolute}.still .end{align-content:end}.still .cap::before,.still .cap .live,.still .cap p i.live{display:none}.still .cap p .pic{display:inline}
@@ -99,18 +112,25 @@ body{font-size:17px;line-height:1.38}.cap.hero p{font-size:17px;margin-top:.6em;
 <div class="step"><span class="big" data-utc="2026-12-31T23:00:00Z"></span><span class="day"></span><h3>полночь в&nbsp;Дании</h3><p>За&nbsp;минуту до&nbsp;неё встают на&nbsp;стулья и&nbsp;ровно в&nbsp;двенадцать прыгают с&nbsp;них в&nbsp;новый год.</p></div>
 <div class="step"><span class="big" data-utc="2027-01-01T00:00:00Z"></span><span class="day"></span><h3>полночь в&nbsp;Шотландии</h3><p>Ждут первого гостя. Хорошо, если он&nbsp;высокий, темноволосый и&nbsp;с&nbsp;угольком в&nbsp;кармане.</p></div>
 <div class="step"><span class="big" data-utc="2027-01-01T03:00:00Z"></span><span class="day"></span><h3>полночь в&nbsp;Рио-де-Жанейро</h3><p>Все в&nbsp;белом перепрыгивают семь океанских волн, по&nbsp;желанию на&nbsp;каждую.</p></div></div></section>
-<section class="cap r" data-s="box"><h2><b>Пять раз</b> по&nbsp;три дня</h2><p>Столько раз в&nbsp;2027-м выходных будет три подряд. А&nbsp;в&nbsp;ноябре даже четыре, с&nbsp;4-го по&nbsp;<span class="nb">7-е</span>. Пятница, <span class="nb">13-е</span>, случится всего одна, в&nbsp;августе.</p></section>
+<section class="cap r" data-s="box"><h2><b>Пять раз</b> по&nbsp;три дня</h2><p>Столько раз в&nbsp;2027-м выходных будет три подряд. А&nbsp;в&nbsp;ноябре даже четыре, с&nbsp;<span style="white-space:nowrap">4-го</span> по&nbsp;<span class="nb">7-е</span>. Пятница, <span class="nb">13-е</span>, случится всего одна, в&nbsp;августе.</p></section>
 <section class="cap" data-s="sputnik"><span class="num">70</span><h2>лет первому спутнику</h2><p>4&nbsp;октября 1957&nbsp;года с&nbsp;Земли запустили шар весом 83,6&nbsp;килограмма. С&nbsp;него началась космическая эра.</p></section>
 <section class="cap r" data-s="record"><span class="num">50</span><h2>лет в&nbsp;пути «Вояджерам»</h2><p>На&nbsp;борту у&nbsp;каждого золотая пластинка: приветствия на&nbsp;55&nbsp;языках, голоса птиц и&nbsp;китов, музыка. Сигнал «Вояджера-1» летит к&nbsp;нам около суток.</p></section>
 <section class="cap" data-s="bell"><span class="num">108</span><h2>ударов колокола</h2><p>Столько раз в&nbsp;новогоднюю ночь он&nbsp;звучит в&nbsp;японских храмах, по&nbsp;числу людских страстей.<i class="live"> Толкните этот.</i></p></section>
 <section class="cap r" data-s="sun" data-b=".32"><h2><b>2&nbsp;августа</b> Солнце погаснет посреди дня</h2><p>Полная тень Луны пройдёт по&nbsp;югу Испании, Северной Африке и&nbsp;Аравии.</p></section>
 <section class="cap r" data-s="sun" data-a=".50" data-b=".95"><h2>Больше <b>шести минут</b> темноты</h2><p>Так будет возле Луксора, и&nbsp;дольше на&nbsp;суше не&nbsp;случится до&nbsp;2114&nbsp;года. В&nbsp;Сочи Луна закроет 35% солнечного диска, в&nbsp;Москве 9%. Смотреть можно только через специальный фильтр.</p></section>
 <section class="cap" data-s="star"><h2>Теперь загадайте <b>желание</b></h2><p>Вслух можно не&nbsp;говорить. <i class="live">Коснитесь звезды и&nbsp;листайте</i><i class="pic">Листайте</i> дальше, остальное сделает магия.</p></section>
-<section class="cap end" data-s="fin"><h2>С Новым 2027 годом!</h2><p class="live">Нажмите на&nbsp;небо, и&nbsp;там расцветёт ещё один залп.</p><div class="acts"><button id="again" type="button">Обойти ёлку ещё раз</button><details><summary>Откуда факты</summary><div>
-<p>Восточный календарь: таблицы Гонконгской обсерватории. Выходные: постановление Правительства РФ №&nbsp;1187 от&nbsp;17&nbsp;сентября 2026&nbsp;года, календарь пятидневной недели.</p><p>Затмение: расчёт по&nbsp;астрономическим эфемеридам, полоса и&nbsp;длительность сверены с&nbsp;Sky&nbsp;&amp;&nbsp;Telescope и&nbsp;Space.com. Спутник, «Вояджеры» и&nbsp;золотая пластинка: NASA и&nbsp;JPL.</p><p>Традиции: Visit&nbsp;Denmark, VisitScotland, Visit&nbsp;Greece, Nippon.com, NPR.</p><p>Очертания материков: Natural&nbsp;Earth. Шрифты: Rubik и&nbsp;Golos&nbsp;Text. Складки бумаги: ambientCG, атлас лент: Poly&nbsp;Haven. Ёлка и&nbsp;подарки сделаны в&nbsp;Blender, движение считает three.js.</p></div></details></div></section>
+<section class="cap end" data-s="fin"><h2>С Новым 2027 годом!</h2><p class="live">Нажмите на&nbsp;небо, и&nbsp;там расцветёт ещё один залп.</p><div class="acts"><button id="again" type="button">Обойти ёлку ещё раз</button><button id="src" class="alt" type="button">Откуда факты</button></div></section>
+<dialog id="facts" aria-labelledby="facts-h"><div class="in"><h2 id="facts-h" tabindex="-1" autofocus>Откуда факты</h2><dl>
+<div><dt>Год Козы</dt><dd>Таблицы восточного календаря Гонконгской обсерватории.</dd></div>
+<div><dt>Выходные</dt><dd>Постановление Правительства РФ №&nbsp;1187 от&nbsp;17&nbsp;сентября 2026&nbsp;года, календарь пятидневной недели.</dd></div>
+<div><dt>Затмение</dt><dd>Расчёт по&nbsp;астрономическим эфемеридам, полоса и&nbsp;длительность сверены с&nbsp;Sky&nbsp;&amp;&nbsp;Telescope и&nbsp;Space.com.</dd></div>
+<div><dt>Спутник и «Вояджеры»</dt><dd>Материалы NASA и&nbsp;JPL, в&nbsp;том числе о&nbsp;золотой пластинке.</dd></div>
+<div><dt>Традиции</dt><dd>Visit&nbsp;Denmark, VisitScotland, Visit&nbsp;Greece, Nippon.com, NPR.</dd></div>
+<div><dt>Из чего сделан сайт</dt><dd>Карта Natural&nbsp;Earth, шрифты Rubik и&nbsp;Golos&nbsp;Text, фактуры ambientCG и&nbsp;Poly&nbsp;Haven. Ёлка собрана в&nbsp;Blender, движением управляет three.js.</dd></div>
+</dl><button id="shut" type="button">Закрыть</button></div></dialog>
 </main>
 <p class="wait">Наряжаем ёлку…</p>
 <script defer src="data.js"></script>
-<script defer src="app.js"></script>
+<script defer src="app.js?v=4"></script>
 </body>
 </html>
